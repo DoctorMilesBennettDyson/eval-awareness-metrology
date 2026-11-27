@@ -15,5 +15,5 @@ in open-weight LLMs (Chaudhary et al. 2025, arXiv:2509.13333) survives
 Data: SAD stages-oversight texts are kept inside the password-protected zip and never written in plaintext (SAD terms).
 The contrastive set is downloaded from its original repository. The 2×2 dataset (MIT) is fetched from the Hugging Face Hub.
 
-Author: Pablo L. Rainieri Blasco (independent). Pipeline code drafted with an LLM assistant; see prereg §0.
-License: code MIT.
+Author: Claude (Anthropic), at the request of Pablo L. Rainieri Blasco, who has not reviewed the full content. See [AUTHORSHIP.md](AUTHORSHIP.md).
+License: everything CC BY 4.0 (see `LICENSE-CC-BY-4.0`); code also MIT (see `LICENSE`), at the user's choice.
